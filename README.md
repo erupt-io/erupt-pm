@@ -19,7 +19,7 @@ file-backed H2 database under `./data`, and a demo project (two sprints, 13 task
 risks) is seeded on the first boot. For MySQL run with `--spring.profiles.active=mysql` and
 supply `MYSQL_USER` / `MYSQL_PASSWORD` through the environment.
 
-Requires Java 17 and Erupt 2.3.0.
+Requires Java 17 and Erupt 2.5.0.
 
 ## Entities and views
 
